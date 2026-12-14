@@ -12,7 +12,7 @@ COPY ./pkg pkg
 
 RUN go build -o /bin/timescaledb-parallel-copy ./cmd/timescaledb-parallel-copy
 
-FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS release
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS release
 
 COPY --from=builder /bin/timescaledb-parallel-copy /bin/timescaledb-parallel-copy
 
