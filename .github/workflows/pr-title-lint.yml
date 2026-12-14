@@ -9,6 +9,6 @@ concurrency:
   cancel-in-progress: true
 jobs:
   lint-pr-title:
-    uses: timescale/cloud-actions/.github/workflows/lint-pr-title.yaml@main
+    uses: timescale/cloud-actions/.github/workflows/lint-pr-title.yaml@cef2ee71ae0753833a2eb79587e01fa9daa3bc8e # main
     with:
       runner: ubuntu-latest
