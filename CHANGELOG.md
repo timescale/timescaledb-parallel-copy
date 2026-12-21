@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.14.2](https://github.com/timescale/timescaledb-parallel-copy/compare/v0.14.1...v0.14.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update non-major dependencies ([#193](https://github.com/timescale/timescaledb-parallel-copy/issues/193)) ([7dc0779](https://github.com/timescale/timescaledb-parallel-copy/commit/7dc0779615b487b4c75a7f9cd6447a6c91ccc3fd))
+
 ## [0.14.1](https://github.com/timescale/timescaledb-parallel-copy/compare/v0.14.0...v0.14.1) (2026-11-25)
 
 
